@@ -1,0 +1,27 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Credenciais e configurações locais (nunca commitar)
+.env
+*.key
+credentials*.json
+secrets*
+
+# Editor / sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dados brutos do INEP: pesados demais para o Git (limite de 100 MB por arquivo no GitHub)
+dados/bruto/*
+!dados/bruto/.gitkeep
+*.zip
