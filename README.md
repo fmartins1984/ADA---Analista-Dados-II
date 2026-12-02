@@ -1,13 +1,13 @@
 # Infraestrutura e equipe das escolas do Distrito Federal (Censo Escolar 2025)
 
-Projeto final do curso DS-PY-004: análise exploratória de dados com Python, NumPy, Pandas e Git.
+Projeto final do curso Análise Dados II: análise exploratória de dados com Python, NumPy, Pandas e Git.
 
 ## Integrantes
 | Nome | GitHub |
 |---|---|
 | Fábio | [fmartins1984](https://github.com/fmartins1984) |
-| Francisco | _preencher_ |
-| Juscelino | _preencher_ |
+| Francisco | [_preencher_]|
+| Juscelino | [juniorjpereira](https://github.com/juniorjpereira) |
 
 ## Sobre a base
 - **Fonte:** Microdados do Censo Escolar da Educação Básica 2025, INEP (versão 2).
