@@ -6,7 +6,7 @@ Projeto final do curso Análise Dados II: análise exploratória de dados com Py
 | Nome | GitHub |
 |---|---|
 | Fábio | [fmartins1984](https://github.com/fmartins1984) |
-| Francisco | [psmarcelovieira](https://github.com/psmarcelovieira/)|
+| Francisco | [psmarcelovieira](https://github.com/psmarcelovieira)|
 | Juscelino | [juniorjpereira](https://github.com/juniorjpereira) |
 
 ## Sobre a base
